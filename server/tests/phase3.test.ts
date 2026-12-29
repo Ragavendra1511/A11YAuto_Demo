@@ -7,7 +7,7 @@ import path from 'node:path';
 import type { AddressInfo } from 'node:net';
 import { encryptSecret, decryptSecret } from '../src/security/credentials.js';
 import { verifyCustomRuleSamples } from '../src/scanners/customRuleRunner.js';
-import { createApp } from '../src/app.js';
+import { createApp } from '../src/application.js';
 
 test('encrypts and decrypts stored credentials using AES-256-GCM', () => {
   const secret = 'atlassian-api-token-secret-123';
