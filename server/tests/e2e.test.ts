@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import type { AddressInfo } from 'node:net';
 import { launchChromiumBrowser } from '../src/scanners/browserLauncher.js';
-import { createApp } from '../src/app.js';
+import { createApp } from '../src/application.js';
 
 async function pollUntilDone(baseUrl: string, scanId: string, cookie: string) {
   for (let i = 0; i < 60; i++) {

@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import type { AddressInfo } from 'node:net';
 import { compareTwoScans } from '../src/reports/scanCompare.js';
-import { createApp } from '../src/app.js';
+import { createApp } from '../src/application.js';
 import type { IssueRecord, ScanRecord } from '../src/types.js';
 
 function makeIssue(overrides: Partial<IssueRecord>): IssueRecord {
