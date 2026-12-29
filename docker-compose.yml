@@ -1,0 +1,12 @@
+services:
+  verapdf:
+    image: verapdf/rest:latest
+    container_name: accesslens-verapdf
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:8080/api/info || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

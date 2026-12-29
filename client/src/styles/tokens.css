@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+
+  /* Exact UI Spec Palette */
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F1F5F9;
+
+  --border-card: #E2E8F0;
+  --border-input: #64748B;
+
+  --text-main: #1F2937;
+  --text-muted: #475569;
+
+  --brand: #1D4ED8;
+  --brand-hover: #1E40AF;
+  --brand-tint: #EFF6FF;
+
+  /* Exact Severity Colors */
+  --sev-critical: #B91C1C;
+  --sev-critical-bg: #FEF2F2;
+
+  --sev-serious: #C2410C;
+  --sev-serious-bg: #FFF7ED;
+
+  --sev-moderate: #A16207;
+  --sev-moderate-bg: #FEFCE8;
+
+  --sev-minor: #475569;
+  --sev-minor-bg: #F1F5F9;
+
+  --ok-color: #166534;
+  --ok-bg: #F0FDF4;
+  --ok-border: #16A34A;
+
+  --warn-color: #78350F;
+  --warn-bg: #FFFBEB;
+  --warn-border: #B45309;
+
+  --radius: 8px;
+}
