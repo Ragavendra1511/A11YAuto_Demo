@@ -1,5 +1,5 @@
 import { config } from './config.js';
-import { createApp } from './app.js';
+import { createApp } from './application.js';
 import { runRetentionCleanup } from './jobs/retention.js';
 
 const { app, db } = createApp();
